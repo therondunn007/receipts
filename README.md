@@ -1,6 +1,6 @@
-# Receipts
+# PCCRC Receipts
 
-A fresh, empty receipts ledger for Android by Shiloh Valley Farm. Starts with no receipts and no personal information — everything you add stays on your phone.
+PCCRC Receipts is a fresh, empty receipts ledger for Android by Shiloh Valley Farm. Free. Starts with no receipts and no personal information — everything you add stays on your phone.
 
 - Take or choose a receipt photo, or add by hand; check/edit date, amount, receipt number, period and note before saving
 - Running total, month groups with subtotals, per-receipt running total
@@ -12,5 +12,7 @@ A fresh, empty receipts ledger for Android by Shiloh Valley Farm. Starts with no
 - Paper-ledger appearance: centered green serif running total, colored split graph at the top, white rounded cards
 - Share app button (and Copy download link) under the total — shares only the download link, never your receipts or information
 - Backup JSON (with photos, receipts + statements), CSV export (receipts and statements), restore from backup skipping duplicates
+
+Version 1.5: renamed PCCRC Receipts — same app and package, so it updates in place and your receipts and statements stay put.
 
 Download: https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk
