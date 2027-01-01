@@ -9,7 +9,8 @@ A fresh, empty receipts ledger for Android by Shiloh Valley Farm. Starts with no
 - Period gap warnings and covered-through date
 - Search, yearly totals, edit/delete, tap photo full-size
 - Account statements: photo pages or by hand — deposits, deductions, starting/ending balance; reconciles on its own with no receipts needed, shown separate from the receipt total so nothing double-counts; off-by amount flagged
-- Share app button (and Copy download link) at the top of the home screen — shares only the download link, never your receipts or information
+- Paper-ledger appearance: centered green serif running total, colored split graph at the top, white rounded cards
+- Share app button (and Copy download link) under the total — shares only the download link, never your receipts or information
 - Backup JSON (with photos, receipts + statements), CSV export (receipts and statements), restore from backup skipping duplicates
 
 Download: https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk
