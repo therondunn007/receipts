@@ -4,7 +4,7 @@ A fresh, empty receipts ledger for Android by Shiloh Valley Farm. Starts with no
 
 - Take or choose a receipt photo, or add by hand; check/edit date, amount, receipt number, period and note before saving
 - Running total, month groups with subtotals, per-receipt running total
-- Split breakdown: Housing 55%, Fees 10%, Savings 10% or 20% — your choice with the Savings rate switch (default 10%), optional Extra fees section at a percentage you set (off by default), Remaining — per receipt, totals, and yearly
+- Split breakdown: Housing 55%, Fees 10%, Savings 10% or 20% — your choice with the Savings rate switch (default 10%), optional Extra fees section at a percentage you set (off by default), Remaining (the unassigned slice after the other splits — a budgeting category, not separate cash in the account; the statement balance is the money actually available) — per receipt, totals, and yearly
 - Duplicate warning (same number, date+amount, exact period, or amount with overlapping period) with save-anyway
 - Period gap warnings and covered-through date
 - Search, yearly totals, edit/delete, tap photo full-size
