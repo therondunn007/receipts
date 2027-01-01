@@ -1,0 +1,14 @@
+# Receipts
+
+A fresh, empty receipts ledger for Android by Shiloh Valley Farm. Starts with no receipts and no personal information — everything you add stays on your phone.
+
+- Take or choose a receipt photo, or add by hand; check/edit date, amount, receipt number, period and note before saving
+- Running total, month groups with subtotals, per-receipt running total
+- Split breakdown: Housing 55%, Fees 10%, Savings 10% or 20% — your choice with the Savings rate switch (default 10%), optional Extra fees section at a percentage you set (off by default), Remaining — per receipt, totals, and yearly
+- Duplicate warning (same number, date+amount, exact period, or amount with overlapping period) with save-anyway
+- Period gap warnings and covered-through date
+- Search, yearly totals, edit/delete, tap photo full-size
+- Account statements: photo pages or by hand — deposits, deductions, starting/ending balance; reconciles on its own with no receipts needed, shown separate from the receipt total so nothing double-counts; off-by amount flagged
+- Backup JSON (with photos, receipts + statements), CSV export (receipts and statements), restore from backup skipping duplicates
+
+Download: https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk
