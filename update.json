@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v2.8: app icon made a little bigger while staying fully inside Samsung and other launcher masks — nothing clipped. Header, receipts, statements, photos, amounts and saved data unchanged. Still free.",
-  "versionCode": 19,
-  "versionName": "2.8"
+  "notes": "PCCRC Receipts v2.9: fixed screen redraw/overlap and jumping when tapping Extra fees, minus/plus or Savings rate \u2014 the screen now stays in place under your finger. Header, icon, receipts, statements, photos, amounts and saved data unchanged. Still free.",
+  "versionCode": 20,
+  "versionName": "2.9"
 }
