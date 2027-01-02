@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v2.7: app icon fixed so the MTC logo and Receipts word are no longer clipped by Samsung and other launcher masks. Header, receipts, statements, photos, amounts and saved data unchanged. Still free.",
-  "versionCode": 18,
-  "versionName": "2.7"
+  "notes": "PCCRC Receipts v2.8: app icon made a little bigger while staying fully inside Samsung and other launcher masks — nothing clipped. Header, receipts, statements, photos, amounts and saved data unchanged. Still free.",
+  "versionCode": 19,
+  "versionName": "2.8"
 }
