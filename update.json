@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v3.0.1: fixes v3.0 crashing on open (scanner native library packaging). Installs over v3.0 and keeps receipts, statements and photos. On-device photo reading for receipts and statements; nothing uploaded. Still free.",
-  "versionCode": 22,
-  "versionName": "3.0.1"
+  "notes": "PCCRC Receipts v3.0.2: fixes v3.0/v3.0.1 crashing on open. Installs over the crashed version and keeps receipts, statements and photos. On-device photo reading; nothing uploaded. Still free.",
+  "versionCode": 23,
+  "versionName": "3.0.2"
 }
