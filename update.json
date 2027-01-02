@@ -1,2 +1,6 @@
-{"apkUrl":"https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk","notes":"v2.5 update. Catalog v46.","versionCode":16,"versionName":"2.5"}
-
+{
+  "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
+  "notes": "PCCRC Receipts v2.6: new MTC logo in the app header and app icon on Android and iPhone web. Receipts, statements, photos, amounts and saved data unchanged. Still free.",
+  "versionCode": 17,
+  "versionName": "2.6"
+}
