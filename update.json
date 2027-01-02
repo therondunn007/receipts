@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v2.9: fixed screen redraw/overlap and jumping when tapping Extra fees, minus/plus or Savings rate \u2014 the screen now stays in place under your finger. Header, icon, receipts, statements, photos, amounts and saved data unchanged. Still free.",
-  "versionCode": 20,
-  "versionName": "2.9"
+  "notes": "PCCRC Receipts v3.0: the photo button now reads receipts and statements on your phone and fills the fields for you to check \u2014 nothing uploaded. Two receipts in one photo are handled one after the other. Fixed the repeating update prompt. Still free.",
+  "versionCode": 21,
+  "versionName": "3.0"
 }
