@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v3.0.5: same reading engine on Android and iPhone, pay-stub reading (net pay, pay period, payroll date, handwritten code), sideways/grey-band fixes, and exact duplicates are blocked instead of saved twice. On-device; nothing uploaded. Still free.",
-  "versionCode": 26,
-  "versionName": "3.0.5"
+  "notes": "PCCRC Receipts v3.0.6: statement deposits are checked against the printed Salary total (no more balance values counted as deposits or false reconciles), scanning is faster, and security hardening seals the on-phone scanner off from the network and verifies updates before installing. On-device; nothing uploaded. Still free.",
+  "versionCode": 27,
+  "versionName": "3.0.6"
 }
