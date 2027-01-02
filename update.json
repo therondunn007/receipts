@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v3.0: the photo button now reads receipts and statements on your phone and fills the fields for you to check \u2014 nothing uploaded. Two receipts in one photo are handled one after the other. Fixed the repeating update prompt. Still free.",
-  "versionCode": 21,
-  "versionName": "3.0"
+  "notes": "PCCRC Receipts v3.0.1: fixes v3.0 crashing on open (scanner native library packaging). Installs over v3.0 and keeps receipts, statements and photos. On-device photo reading for receipts and statements; nothing uploaded. Still free.",
+  "versionCode": 22,
+  "versionName": "3.0.1"
 }
