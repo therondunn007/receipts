@@ -1,6 +1,6 @@
 {
   "apkUrl": "https://github.com/therondunn007/receipts/releases/latest/download/receipts.apk",
-  "notes": "PCCRC Receipts v3.0.6: statement deposits are checked against the printed Salary total (no more balance values counted as deposits or false reconciles), scanning is faster, and security hardening seals the on-phone scanner off from the network and verifies updates before installing. On-device; nothing uploaded. Still free.",
-  "versionCode": 27,
-  "versionName": "3.0.6"
+  "notes": "PCCRC Receipts v3.0.7: footer now shows the real installed version (it was stuck showing v3.0.5 in v3.0.6), plus everything in v3.0.6 \u2014 statement deposits checked against the printed Salary total, faster scanning, security hardening. On-device; nothing uploaded. Still free.",
+  "versionCode": 28,
+  "versionName": "3.0.7"
 }
